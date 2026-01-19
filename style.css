@@ -7,16 +7,18 @@ body {
 h1 {
     color: #007BFF;
     text-align: center;
+    font-size: 48px;
     margin-top: 20px;
 }   
 p {
     line-height: 1.6;
+    font-size: 20px;
     margin: 15px;
 }
 
 .guessNumberContainer {
-    max-width: 400px;
-    margin:auto;
+    max-width: 600px;
+    margin: 90px auto;
     padding: 20px;
     display: flex;
     justify-content: center;
@@ -24,4 +26,67 @@ p {
     background-color: #fff;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.textContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+#btn1{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+}
+#btn1{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+}
+#btn2{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff0000;
+    color: white;
+    cursor: pointer;
+}
+#btn1:hover{
+    background-color: white;
+    color: #007BFF ;
+    border: 2px solid #007BFF;
+    transition: 0.9s;
+}
+#btn2:hover{
+    background-color: white;
+    color: #ff0000 ;
+    border: 2px solid #ff0000;
+    transition: 0.9s;
+}
+
+.attempts{
+    margin: 40px 60px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #dedede;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
 }
