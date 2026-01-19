@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+h1 {
+    color: #007BFF;
+    text-align: center;
+    margin-top: 20px;
+}   
+p {
+    line-height: 1.6;
+    margin: 15px;
+}
+
+.guessNumberContainer {
+    max-width: 400px;
+    margin:auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}

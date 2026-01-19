@@ -7,11 +7,24 @@
     <title>Document</title>
 </head>
 <body>
-    <input type="number" name="input" id="inputnumber">
-    <button id="btn" onclick="getRandom()">Valider</button>
-    <button id="btn" onclick="resetGame()">Reset</button>
-    <p id="message"></p>
-    <p id="historyDisplay"></p>
+    <div class="guessNumberContainer">
+        <div class="textContent">
+            <h1>Guess the Number Game</h1>
+            <p>Try to guess the number between 1 and 100!</p>
+            <input type="number" name="input" id="inputnumber"> 
+        </div>
+        <div class="btn">
+            <button id="btn" onclick="getRandom()">Valider</button>
+            <button id="btn" onclick="resetGame()">Reset</button>
+        </div>
+    </div>
+   
+    <div class="attempts">
+        <h3>Your attempts</h3>
+        <p id="message"></p>
+        <p id="historyDisplay"></p>
+    </div>
+    
 
     <script src="script.js"></script>
 </body>
